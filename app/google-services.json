@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "626613325695",
+    "firebase_url": "https://app-androi-studio-default-rtdb.firebaseio.com",
+    "project_id": "app-androi-studio",
+    "storage_bucket": "app-androi-studio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626613325695:android:39c84ce150c26d3ca2544a",
+        "android_client_info": {
+          "package_name": "com.company.kitragiuaki"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZckUI3X38IGvlCOpwSTC04eVtW_VKbo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:626613325695:android:833631abf7f9fd7da2544a",
+        "android_client_info": {
+          "package_name": "com.example.myapplicationgiuaky"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZckUI3X38IGvlCOpwSTC04eVtW_VKbo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
